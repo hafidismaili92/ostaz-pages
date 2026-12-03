@@ -44,7 +44,7 @@ JUNK = re.compile(r'^[\s &;#0-9.,:/\-]*$')
 # de fichier sous /en/, /es/ et /ar/. Toute nouvelle page légale traduite
 # doit être ajoutée ici, sinon les versions étrangères de la page de
 # présentation continueront de pointer vers le français.
-LOCALISED_PAGES = [u'suppression-compte', u'confidentialite']
+LOCALISED_PAGES = [u'suppression-compte', u'confidentialite', u'cgu']
 
 SITE = u'https://profkit.hafidonline.org'
 

@@ -99,4 +99,36 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://profkit.hafidonline.org/ar/confidentialite"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://profkit.hafidonline.org/confidentialite"/>
   </url>
+  <url>
+    <loc>https://profkit.hafidonline.org/cgu</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://profkit.hafidonline.org/cgu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://profkit.hafidonline.org/en/cgu"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://profkit.hafidonline.org/es/cgu"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://profkit.hafidonline.org/ar/cgu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://profkit.hafidonline.org/cgu"/>
+  </url>
+  <url>
+    <loc>https://profkit.hafidonline.org/en/cgu</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://profkit.hafidonline.org/cgu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://profkit.hafidonline.org/en/cgu"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://profkit.hafidonline.org/es/cgu"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://profkit.hafidonline.org/ar/cgu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://profkit.hafidonline.org/cgu"/>
+  </url>
+  <url>
+    <loc>https://profkit.hafidonline.org/es/cgu</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://profkit.hafidonline.org/cgu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://profkit.hafidonline.org/en/cgu"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://profkit.hafidonline.org/es/cgu"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://profkit.hafidonline.org/ar/cgu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://profkit.hafidonline.org/cgu"/>
+  </url>
+  <url>
+    <loc>https://profkit.hafidonline.org/ar/cgu</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://profkit.hafidonline.org/cgu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://profkit.hafidonline.org/en/cgu"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://profkit.hafidonline.org/es/cgu"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://profkit.hafidonline.org/ar/cgu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://profkit.hafidonline.org/cgu"/>
+  </url>
 </urlset>
